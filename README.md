@@ -16,3 +16,5 @@ Object-oriented low-level design solutions in Java, one folder per problem.
 | ATM | [`atm/`](atm/) |
 | LinkedIn | [`linkedin/`](linkedin/) |
 | Coffee Machine | [`coffee-machine/`](coffee-machine/) |
+| Tic Tac Toe | [`tic-tac-toe/`](tic-tac-toe/) |
+| Snake and Ladder | [`snake-and-ladder/`](snake-and-ladder/) |
